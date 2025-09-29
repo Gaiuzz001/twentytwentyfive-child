@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+:root {
+  --stage-1: 25%;
+  --stage-2: 50%;
+  --stage-3: 75%;
+  --stage-4: 100%;
+  --progbar-bg: lightgray;
+  --stage-1-bg: red;
+  --stage-2-bg: orange;
+  --stage-3-bg: greenyellow;
+  --stage-4-bg: green;
+}
+.container {
+  margin: 6em auto;
+  width: 40%;
+}
+.progress-bar {
+  height: 40px;
+  background: var(--progbar-bg);
+  border-radius: 30px;
+}
+.prog-status {
+  height: 40px;
+  width: 10%;
+  border-radius: 20px;
+  background: red;
+  animation: 6s linear load infinite;
+}
+@keyframes load {
+  50% {
+    width: 50%;
+    background: blue;
+  }
+  100% {
+    width: 100%;
+    background: green;
+  }
+}

@@ -1,0 +1,73 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "settings": {
+        "color": {
+            "custom": true,
+            "customGradient": true,
+            "duotone": [],
+            "gradients": [
+                {
+                    "name": "Da verde chiaro a beige",
+                    "slug": "light-green-to-beige",
+                    "gradient": "linear-gradient(90deg, #ccd5ae 0%, #fefae0 100%)"
+                }
+            ],
+            "link": true,
+            "palette": [
+                {
+                    "name": "verde",
+                    "slug": "green",
+                    "color": "#ccd5ae"
+                },
+                {
+                    "name": "verde chiaro",
+                    "slug": "light-green",
+                    "color": "#e9edc9"
+                },
+                {
+                    "name": "beige",
+                    "slug": "beige",
+                    "color": "#fefae0"
+                }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "open-sans, sans-serif",
+                    "name": "open sans",
+                    "slug": "open-sans",
+                    "fontFace": [
+                        {
+                            "fontFamily": "open-sans",
+                            "fontStyle": "normal",
+                            "fontWeight": "400",
+                            "src": [
+                                "file:./assets/fonts/OpenSans-Regular.woff",
+                                "file:./assets/fonts/OpenSans-Regular.woff2"
+                            ]
+                        },
+                        {
+                            "fontFamily": "open-sans",
+                            "fontStyle": "normal",
+                            "fontWeight": "700",
+                            "src": [
+                                "file:./assets/fonts/OpenSans-bold.woff",
+                                "file:./assets/fonts/OpenSans-bold.woff2"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "styles": {
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--open-sans)"
+        },
+        "color": {
+            "background": "var(--wp--preset--color--beige)"
+        }
+    }
+}

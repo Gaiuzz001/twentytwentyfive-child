@@ -1,0 +1,18 @@
+{
+    "$schema": "https://advancedcustomfields.com/schemas/json/main/block.json",
+    "apiVersion": 2,
+    "name": "acf/personal-card",
+    "title": "Personal card",
+    "description": "Custom personal-card content",
+    "style": [ "file:./personal-card.css" ],
+    "category": "formatting",
+    "icon": "admin-comments",
+    "keywords": ["card", "person", "personal"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "personal-card.php"
+    },
+    "supports": {
+        "anchor": true
+    }
+}
